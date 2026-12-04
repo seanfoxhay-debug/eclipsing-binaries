@@ -1,0 +1,4 @@
+Data/
+OGLE data/
+runs/
+*.npy
